@@ -9,7 +9,7 @@ Frontend-first Full Stack Developer with 5+ years building fast, accessible web 
 ## 🔥 Currently building
 
 <!--NOW:START-->
-- **[astro-portfolio](https://github.com/davidsilva131/astro-portfolio)** — My portfolio — Astro + Tailwind. Work in progress. · Astro
+- **[Optimi-ez](https://github.com/davidsilva131/Optimi-ez)** — Optimizador de Windows para juegos, escrito en Rust · Rust
 <!--NOW:END-->
 
 ## 🛠️ Stack
@@ -25,8 +25,8 @@ Frontend-first Full Stack Developer with 5+ years building fast, accessible web 
 ## 📌 Featured
 
 <!--FEATURED:START-->
-- **[astro-portfolio](https://github.com/davidsilva131/astro-portfolio)** — My portfolio — Astro + Tailwind. Work in progress. · Astro
 - **[Optimi-ez](https://github.com/davidsilva131/Optimi-ez)** — Optimizador de Windows para juegos, escrito en Rust · Rust
+- **[astro-portfolio](https://github.com/davidsilva131/astro-portfolio)** — My portfolio — Astro + Tailwind. Work in progress. · Astro
 - **[RAGScope](https://github.com/davidsilva131/RAGScope)**
 - **[ELIMAR](https://github.com/davidsilva131/ELIMAR)**
 <!--FEATURED:END-->
